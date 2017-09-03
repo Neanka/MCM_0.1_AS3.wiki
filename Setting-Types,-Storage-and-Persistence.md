@@ -1,0 +1,72 @@
+The MCM offers three mechanisms for modders to store mod settings.
+1. Mod Settings
+2. Global Values
+3. Papyrus
+
+# Introducing ModSettings
+ModSettings are a new storage mechanism for mod settings that mods can use to store data.
+
+All mod settings must be defined in `MCM\Config\ModName\settings.ini`.
+
+User settings live in `Data\MCM\Settings\ModName.ini`. (this file is automatically created and updated by the MCM)
+
+ModSettings are recommended if the setting should persist for the game installation, and if it is desirable for users to share configuration files with others.
+
+The following Papyrus functions are available for retrieving and setting ModSettings.
+```
+; Obtains the value of a mod setting.
+int Function GetModSettingInt(string asModName, string asSetting) native global
+bool Function GetModSettingBool(string asModName, string asSetting) native global
+float Function GetModSettingFloat(string asModName, string asSetting) native global
+string Function GetModSettingString(string asModName, string asSetting) native global
+
+; Sets the value of a mod setting.
+Function SetModSettingInt(string asModName, string asSettingName, int aiValue) native global
+Function SetModSettingBool(string asModName, string asSettingName, bool abValue) native global
+Function SetModSettingFloat(string asModName, string asSettingName, float afValue) native global
+Function SetModSettingString(string asModName, string asSettingName, string asValue) native global
+```
+
+# Global Values
+Settings can be stored as floats via the existing GlobalValue system. If a setting type is specified as a GlobalValue in the menu's JSON descriptor, the value of the setting is retrieved from the specified GlobalValue form from the game. Value changes in the menu will update the GlobalValue accordingly.
+
+GlobalValues are stored internally as floats. They can also be used for integers and boolean values, but modders should note that large integers stored in floats will suffer from precision loss.
+
+GlobalValues are recommended if the setting should be saved with the savegame/character or is not suitable for storage outside the savegame.
+
+# Papyrus
+Modders can also store settings in their own Papyrus scripts.
+
+There are two ways to do this:
+- Adding a Papyrus action to a MCM control to pass values to a specified function when they are changed.
+- Registering for a setting-changed event that the MCM dispatches whenever the user changes a setting.
+
+## Control Action
+Use the {value} keyword to substitute the value of a control in a Papyrus function call.
+```
+{
+  ...
+  "action": {
+    "type": "CallQuestFunction",
+    "form": "MCM_Demo.esp|800",
+    "function": "OnSliderValueChanged",
+    "params": ["{value}"]
+  }
+}
+```
+
+## Event Registration
+Use the following code to register for a setting changed event:
+```
+Event OnInit()
+    RegisterForExternalEvent("OnMCMSettingChange|ModName", "OnMCMSettingChange")
+EndEvent
+
+Function OnMCMSettingChange(string modName, string id)
+    If (modName == "ModName")
+        If (id == "MyControlID")
+            Debug.Notification("MyControlID's value was changed!")
+        EndIf
+    EndIf
+EndFunction
+```
