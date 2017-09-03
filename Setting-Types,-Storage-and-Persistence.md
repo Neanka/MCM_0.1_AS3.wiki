@@ -91,11 +91,11 @@ Use the `{value}` keyword to substitute the value of a control in a Papyrus func
 Use the following code to register for a setting changed event:
 ```
 Event OnInit()
-    RegisterForExternalEvent("OnMCMSettingChange|ModName", "OnMCMSettingChange")
+    RegisterForExternalEvent("OnMCMSettingChange|MyModName", "OnMCMSettingChange")
 EndEvent
 
 Function OnMCMSettingChange(string modName, string id)
-    If (modName == "ModName")
+    If (modName == "MyModName")
         If (id == "MyControlID")
             Debug.Notification("MyControlID's value was changed!")
         EndIf
