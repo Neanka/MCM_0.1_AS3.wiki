@@ -6,15 +6,15 @@ Data/
 └── MCM/
     ├── Config/
     │   ├── Mod1/
-    │   │   ├── config.json         (Required) 
-    │   │   ├── keybinds.json       (Optional)
-    │   │   ├── settings.ini        (Optional)
+    │   │   ├── config.json         (Required) Menu Layout
+    │   │   ├── keybinds.json       (Optional) Keybind Definitions
+    │   │   ├── settings.ini        (Optional) Mod Setting Defaults
     │   ├── Mod2/
     │   │   ├── ...
     │   └── Mod3/
     │   │   ├── ...
     └─── Settings/
-         ├── Mod1.ini
-         ├── Mod2.ini
-         └── Mod3.ini
+         ├── Mod1.ini               Mod Settings for Mod1
+         ├── Mod2.ini               Mod Settings for Mod2
+         └── Mod3.ini               Mod Settings for Mod3
 ```
