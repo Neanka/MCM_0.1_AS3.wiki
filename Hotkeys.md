@@ -60,11 +60,10 @@ Runs the specified console command. This will also log the command to the comman
     },
     {
       "id": "demoHotkey4",
-      "text": "Notification Demo",
-      "type": "hotkey",
-      "help": "Hold down and release this hotkey to display a notification that shows how long the key was held down for.",
-      "valueOptions": {
-        "allowModifierKeys": 0
+      "desc": "Notification Demo",
+      "action": {
+        "type": "SendEvent",
+        "form": "MCM_Demo.esp|800"
       }
     }
   ]
