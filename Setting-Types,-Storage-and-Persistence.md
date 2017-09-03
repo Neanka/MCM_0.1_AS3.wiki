@@ -18,11 +18,11 @@ ModSettings are recommended if the setting should persist for the game installat
   "id": "fSliderValue:Main",
   "text": "Demo Slider",
   "type": "slider",
-  "help": "A standard slider with constraints. Range: 0-1, Step: 0.01.",
+  "help": "A standard slider with constraints. Range: 1-100, Step: 1.",
   "valueOptions": {
-    "min": 0,
-    "max": 1,
-    "step": 0.01,
+    "min": 1,
+    "max": 100,
+    "step": 1,
     "sourceType": "ModSettingFloat"
   }
 }
