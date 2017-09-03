@@ -74,7 +74,7 @@ There are two ways to do this:
 - Registering for a setting-changed event that the MCM dispatches whenever the user changes a setting.
 
 ## Control Action
-Use the {value} keyword to substitute the value of a control in a Papyrus function call.
+Use the `{value}` keyword to substitute the value of a control in a Papyrus function call.
 ```
 {
   ...
