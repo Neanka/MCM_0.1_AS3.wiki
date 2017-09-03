@@ -1,7 +1,7 @@
 # About Hotkeys
 Hotkeys are a powerful feature of the MCM that allows for the execution of a mod action when a key is pressed.
 
-Conflict detection is built-in - users will be asked whether to replace a key already bound to another mod action. Attempting to bind a key to an existing in-game function will also result in a warning message.
+Conflict detection is built-in - users will be asked whether to replace a key already bound to another mod action. Attempting to bind a key to an existing in-game function will result in a warning message.
 
 All registered MCM hotkeys will also be displayed in the Hotkey Manager page for centralized management.
 
