@@ -12,6 +12,22 @@ User settings live in `Data\MCM\Settings\ModName.ini`. This file is automaticall
 
 ModSettings are recommended if the setting should persist for the game installation, and if it is desirable for users to share configuration files with others.
 
+## Example
+```
+{
+  "id": "fSliderValue:Main",
+  "text": "Demo Slider",
+  "type": "slider",
+  "help": "A standard slider with constraints. Range: 0-1, Step: 0.01.",
+  "valueOptions": {
+    "min": 0,
+    "max": 1,
+    "step": 0.01,
+    "sourceType": "ModSettingFloat"
+  }
+}
+```
+
 The following Papyrus functions are available for retrieving and setting ModSettings.
 ```
 ; Obtains the value of a mod setting.
@@ -33,6 +49,22 @@ Settings can be stored as floats via the existing GlobalValue system. If a setti
 GlobalValues are stored internally as floats. They can also be used for integers and boolean values, but modders should note that large integers stored in floats will suffer from precision loss.
 
 GlobalValues are recommended if the setting should be saved with the savegame/character or is not suitable for storage outside the savegame.
+
+## Example
+```
+{
+  "text": "Game Hour",
+  "type": "slider",
+  "help": "This slider controls the current time of day. Range: 0-23",
+  "valueOptions": {
+    "min": 0,
+    "max": 23,
+    "step": 1,
+    "sourceType": "GlobalValue",
+    "sourceForm": "Fallout4.esm|38"
+  }
+}
+```
 
 # Papyrus
 Modders can also store settings in their own Papyrus scripts.
