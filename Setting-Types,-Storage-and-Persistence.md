@@ -3,6 +3,15 @@ The MCM offers three mechanisms for modders to store mod settings.
 2. Global Values
 3. Papyrus
 
+The following MCM controls accept values:
+
+| Control Type | Value Type |
+|--------------|------------|
+| Switcher     | Bool       |
+| Slider       | Float      |
+| Stepper      | Int        |
+| Dropdown     | Int        |
+
 # Introducing ModSettings
 ModSettings are a new storage mechanism for mod settings that mods can use to store data.
 
