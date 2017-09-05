@@ -9,9 +9,9 @@ MCM controls - such as sliders, buttons and text - are used to build up a menu.
 {
   "modName": "MyAwesomeMod",           // Your plugin name, without the extension.
   "displayName": "My Awesome Mod",     // The name to be displayed in the MCM menu.
-  "minMCMVersion": 1,                  // The minimum required MCM versioncode. Optional.
+  "minMCMVersion": 1,                  // (Optional) The minimum required MCM versioncode.
   "content": [...],                    // The contents of the mod configuration menu.
-  "pages": [{
+  "pages": [{                          // (Optional) Subpages of the config menu.
     "pageDisplayName": "Main Page",    // The display name of the page.
     "content": [...]                   // The contents of the page.
   }]
