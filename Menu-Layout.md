@@ -31,4 +31,21 @@ e.g. For a mod named `MyAwesomeMod.esp`, `modName` should be `MyAwesomeMod` and 
 `minMCMVersion ` is the minimum MCM version-code that your menu requires. If the user has an older version of MCM installed, they will be asked to update the MCM before they can access the menu.
 
 ## content (required)
-todo
+Your MCM menu layout goes here. Use MCM controls to build your menu. Menus are laid out from top-to-bottom. There is no concept of nesting.
+
+Here is a simple example that displays a header titled "Hello World!" with a text control below it.
+```
+{
+  ...
+  "content": [
+    {
+      "text": "Hello World!",
+      "type": "section"
+    },
+    {
+      "text": "Welcome to the Fallout 4 Mod Configuration Menu!",
+      "type": "text"
+    }
+  ]
+}
+```
