@@ -55,7 +55,7 @@ Here is a simple example that displays a header titled "Hello World!" with a tex
 ## pages (optional)
 A configuration menu can have multiple sub-pages to group related settings. To create a page, add a new entry to the pages array. A page must have a display name (`pageDisplayName`) - this specifies the page label that will be shown in the left panel. Page content follows the same format as the top-level `contents` array.
 
-Example:
+### Example:
 ```
 {
   ...
