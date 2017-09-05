@@ -31,7 +31,7 @@ e.g. For a mod named `MyAwesomeMod.esp`, `modName` should be `MyAwesomeMod` and 
 `minMCMVersion ` is the minimum MCM version-code that your menu requires. If the user has an older version of MCM installed, they will be asked to update the MCM before they can access the menu.
 
 ## content (required)
-Your MCM menu layout goes here. Use MCM controls to build your menu. Menus are laid out from top-to-bottom. There is no concept of nesting.
+Your MCM menu layout goes here. Use MCM controls to build your menu. Menus are laid out from top-to-bottom.
 
 Here is a simple example that displays a header titled "Hello World!" with a text control below it.
 ```
