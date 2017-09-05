@@ -42,7 +42,7 @@ This is a list of required plugins for the configuration menu. If the user does 
 ```
 
 ## content (required)
-Your MCM menu layout goes here. Use MCM controls to build your menu. Menus are laid out from top-to-bottom.
+Your MCM menu layout goes here. Use [[MCM controls|Control Types]] to build your menu. Menus are laid out from top-to-bottom.
 
 For a full list of the available MCM controls, check out the MCM Controls wiki page.
 
