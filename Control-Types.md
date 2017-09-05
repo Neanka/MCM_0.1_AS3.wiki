@@ -131,7 +131,7 @@ A dropdown allows a single selection from multiple choices. All choices may be v
 
 # Hotkey
 Hotkeys are a powerful feature of the MCM that allows you to execute a mod action when a key is pressed.
-All hotkeys must be defined in `keybinds.json`.
+All hotkeys must be defined in `keybinds.json`. See [[Hotkeys|Hotkeys]].
 ```
 {
   "id": "demo_hotkey",
