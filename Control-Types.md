@@ -67,23 +67,23 @@ Action types:
 {
   "text": "Demo Button",
   "type": "button",
-  "help": "Displays a messagebox via a CallGlobalFunction action.",
-  "action": {
-    "type": "CallGlobalFunction",
-    "script": "Debug",
-    "function": "MessageBox",
-    "params": ["Hello world!"]
-  }
-},
-{
-  "text": "Another Demo Button",
-  "type": "button",
   "help": "This button sets the slider value to 50.",
   "action": {
     "type": "CallFunction",
     "form": "MCM_Demo.esp|800",
     "function": "SetSliderValue",
     "params": [50.0]
+  }
+},
+{
+  "text": "Another Demo Button",
+  "type": "button",
+  "help": "Displays a messagebox via a CallGlobalFunction action.",
+  "action": {
+    "type": "CallGlobalFunction",
+    "script": "Debug",
+    "function": "MessageBox",
+    "params": ["Hello world!"]
   }
 }
 ```
