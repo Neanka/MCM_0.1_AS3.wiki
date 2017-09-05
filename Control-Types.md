@@ -67,11 +67,11 @@ Action types:
 {
   "text": "Demo Button",
   "type": "button",
-  "help": "This button sets the slider value to 50.",
+  "help": "This button sets the intensity to 50.",
   "action": {
     "type": "CallFunction",
     "form": "MCM_Demo.esp|800",
-    "function": "SetSliderValue",
+    "function": "SetIntensity",
     "params": [50.0]
   }
 },
