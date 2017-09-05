@@ -33,6 +33,8 @@ e.g. For a mod named `MyAwesomeMod.esp`, `modName` should be `MyAwesomeMod` and 
 ## content (required)
 Your MCM menu layout goes here. Use MCM controls to build your menu. Menus are laid out from top-to-bottom.
 
+For a full list of the available MCM controls, check out the MCM Controls wiki page.
+
 Here is a simple example that displays a header titled "Hello World!" with a text control below it.
 ```
 {
