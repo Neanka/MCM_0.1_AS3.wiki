@@ -14,6 +14,12 @@ The following MCM controls accept values:
 
 To specify a value source type, set `sourceType` in the control's `valueOptions`.
 
+Valid options for `sourceType` are:
+- ModSettingBool
+- ModSettingInt
+- ModSettingFloat
+- GlobalValue
+
 # Introducing ModSettings
 ModSettings are a new storage mechanism for mod settings that mods can use to store data.
 
