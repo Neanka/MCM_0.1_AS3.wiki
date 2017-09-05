@@ -2,7 +2,7 @@ Configuration menus are defined in `MCM\Config\ModName\config.json`.
 
 This file is written in [JSON](http://www.json.org/) - a lightweight, human-readable format.
 
-MCM controls - such as sliders, buttons and text - are used to build up a menu.
+[[MCM controls|Control Types]] - such as sliders, buttons and text - are used to build up a menu.
 
 # JSON File Layout
 ```
