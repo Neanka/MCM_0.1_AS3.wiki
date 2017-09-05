@@ -8,7 +8,7 @@ ModSettings are a new storage mechanism for mod settings that mods can use to st
 
 All mod settings must be defined in `MCM\Config\ModName\settings.ini`.
 
-User settings live in `Data\MCM\Settings\ModName.ini`. This file is automatically created and updated by the MCM.
+User settings live in `MCM\Settings\ModName.ini`. This file is automatically created and updated by the MCM.
 
 ModSettings are recommended if the setting should persist for the game installation, and if it is desirable for users to share configuration files with others.
 
