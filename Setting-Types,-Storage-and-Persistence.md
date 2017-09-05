@@ -12,6 +12,8 @@ The following MCM controls accept values:
 | Stepper      | Int        |
 | Dropdown     | Int        |
 
+To specify a value source type, specify `sourceType` in the control's `valueOptions`.
+
 # Introducing ModSettings
 ModSettings are a new storage mechanism for mod settings that mods can use to store data.
 
