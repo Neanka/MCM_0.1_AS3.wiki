@@ -67,6 +67,12 @@ A switcher is a two-state ON/OFF control.
 
 # Button
 A button performs an action when clicked.
+
+Action types:
+- CallFunction: Calls a Papyrus function on the specified form.
+- CallGlobalFunction: Calls a global Papyrus function on the specified script.
+
+## Example
 ```
 {
   "text": "Demo Button",
@@ -77,6 +83,17 @@ A button performs an action when clicked.
     "script": "Debug",
     "function": "MessageBox",
     "params": ["Hello world!"]
+  }
+},
+{
+  "text": "Another Demo Button",
+  "type": "button",
+  "help": "This button sets the slider value to 50.",
+  "action": {
+    "type": "CallFunction",
+    "form": "MCM_Demo.esp|800",
+    "function": "SetSliderValue",
+    "params": [50.0]
   }
 }
 ```
