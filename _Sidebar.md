@@ -1,4 +1,4 @@
-1. [[About|Home]]
+1. [[Home|Home]]
 
 2. Getting Started with the MCM
 
