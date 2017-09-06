@@ -12,10 +12,14 @@ The following control types are available:
 - Image
 
 # Spacer
-The spacer control type is used to add empty space to a configuration menu.
+The spacer control type is used to add empty space to a configuration menu.  
+_`numLines`_: (Optional) The number of lines of space to add.  
+_`height`_: (Optional) The height, in pixels, of space to add.  
 ```
 {
-  "type": "spacer"
+  "type": "spacer",
+  "numLines": 3,      // Optional - use either numLines or height - not both
+  "height": 20        // Optional
 }
 ```
 
