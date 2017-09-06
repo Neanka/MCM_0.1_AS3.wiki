@@ -1,9 +1,11 @@
-1. Getting Started with the MCM
+1. [[About|Home]]
 
-2. [[Menu Layout|Menu Layout]]
+2. Getting Started with the MCM
 
-3. [[Control Types|Control Types]]
+3. [[Menu Layout|Menu Layout]]
 
-4. [[Setting Types, Storage and Persistence|Setting Types, Storage and Persistence]]
+4. [[Control Types|Control Types]]
 
-5. [[Hotkeys|Hotkeys]]
+5. [[Setting Types, Storage and Persistence|Setting Types, Storage and Persistence]]
+
+6. [[Hotkeys|Hotkeys]]
