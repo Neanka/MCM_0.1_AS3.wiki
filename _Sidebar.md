@@ -1,6 +1,6 @@
 1. [[Home|Home]]
 
-2. Getting Started with the MCM
+2. [[Getting Started with the MCM|Getting Started]]
 
 3. [[Menu Layout|Menu Layout]]
 
