@@ -9,7 +9,7 @@ This file is written in [JSON](http://www.json.org/) - a lightweight, human-read
 {
   "modName": "MyAwesomeMod",          // Your plugin name, without the extension.
   "displayName": "My Awesome Mod",    // The name to be displayed in the MCM menu.
-  "minMCMVersion": 1,                 // (Optional) The minimum required MCM versioncode.
+  "minMcmVersion": 1,                 // (Optional) The minimum required MCM versioncode.
   "pluginRequirements": [...],        // (Optional) A list of required plugins.
   "content": [...],                   // The contents of the mod configuration menu.
   "pages": [{                         // (Optional) Subpages of the config menu.
@@ -28,8 +28,8 @@ e.g. For a mod named `MyAwesomeMod.esp`, `modName` should be `MyAwesomeMod` and 
 ## displayName (required)
 `displayName` is the name that will be displayed in the left panel in the MCM.
 
-## minMCMVersion (optional)
-`minMCMVersion ` is the minimum MCM version-code that your menu requires. If the user has an older version of MCM installed, they will be asked to update the MCM before they can access the menu.
+## minMcmVersion (optional)
+`minMcmVersion` is the minimum MCM version-code that your menu requires. If the user has an older version of MCM installed, they will be asked to update the MCM before they can access the menu.
 
 ## pluginRequirements (optional)
 This is a list of required plugins for the configuration menu. If the user does not have a required plugin installed and enabled, they will be notified which plugins are missing.
