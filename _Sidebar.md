@@ -1,1 +1,3 @@
-test sidebar
+[[Home|Home]]
+
+[[Control Types|Control Types]]
