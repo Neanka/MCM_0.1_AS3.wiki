@@ -1,6 +1,6 @@
 # MCM Control Types
 The following control types are available:
-- Empty
+- Spacer
 - Section
 - Text
 - Switcher
@@ -11,11 +11,11 @@ The following control types are available:
 - Hotkey
 - Image
 
-# Empty
-The empty control type is a spacer element.
+# Spacer
+The spacer control type is used to add empty space to a configuration menu.
 ```
 {
-  "type": "empty"
+  "type": "spacer"
 }
 ```
 
