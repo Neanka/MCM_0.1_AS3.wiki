@@ -145,7 +145,7 @@ All hotkeys must be defined in `keybinds.json`. See [[Hotkeys|Hotkeys]].
 # Image
 An image control displays a Flash vector asset.  
 
-`libName`: Folder name in `MCM\Config\libName\lib.swf`  
+`libName`: Folder name in `MCM\Config\libName\lib.swf`. Same as modName unless using a shared resource.  
 `className`: The AS3 export linkage for the image.  
 _`width`_: (Optional) The desired width of the image, in pixels.  
 _`height`_: (Optional) The desired height of the image, in pixels.
