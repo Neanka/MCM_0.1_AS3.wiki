@@ -96,7 +96,7 @@ Use the `{value}` keyword to substitute the value of a control in a Papyrus func
 {
   ...
   "action": {
-    "type": "CallQuestFunction",
+    "type": "CallFunction",
     "form": "MCM_Demo.esp|800",
     "function": "OnSliderValueChanged",
     "params": ["{value}"]
