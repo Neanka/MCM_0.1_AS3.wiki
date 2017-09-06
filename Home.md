@@ -13,9 +13,9 @@ Data/
     ├── Config/
     │   ├── Mod1/
     │   │   ├── config.json         (Required) Menu Layout
-    │   │   ├── lib.swf             (Optional) Image library
+    │   │   ├── settings.ini        (Optional) Mod Setting Defaults
     │   │   ├── keybinds.json       (Optional) Keybind Definitions
-    │   │   └── settings.ini        (Optional) Mod Setting Defaults
+    │   │   └── lib.swf             (Optional) Image library
     │   ├── Mod2/
     │   │   └── ...
     │   └── Mod3/
