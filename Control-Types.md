@@ -9,6 +9,7 @@ The following control types are available:
 - Stepper
 - Dropdown
 - Hotkey
+- Image
 
 # Empty
 The empty control type is a spacer element.
@@ -138,5 +139,24 @@ All hotkeys must be defined in `keybinds.json`. See [[Hotkeys|Hotkeys]].
   "text": "Demo Hotkey",
   "type": "hotkey",
   "help": "This hotkey does something cool."
+}
+```
+
+# Image
+An image control displays a Flash vector asset.  
+
+`libName`: Folder name in `MCM\Config\libName\lib.swf`  
+`className`: The AS3 export linkage for the image.  
+`_width_`: (Optional) The desired width of the image, in pixels.  
+`_height_`: (Optional) The desired height of the image, in pixels.
+  
+Note that images must be in vector format. Bitmaps may not be loaded into an image control.  
+```
+{
+  "type": "image",
+  "libName": "MCM_Demo",
+  "className": "MyImage",
+  "width": 300             // optional
+  "height": 300            // optional
 }
 ```
