@@ -1,4 +1,4 @@
-1. [[Getting Started|Home]]
+1. [[Getting Started with the MCM|Home]]
 
 2. [[Menu Layout|Menu Layout]]
 
