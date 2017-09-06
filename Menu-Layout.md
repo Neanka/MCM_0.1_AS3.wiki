@@ -32,7 +32,7 @@ e.g. For a mod named `MyAwesomeMod.esp`, `modName` should be `MyAwesomeMod` and 
 `minMCMVersion ` is the minimum MCM version-code that your menu requires. If the user has an older version of MCM installed, they will be asked to update the MCM before they can access the menu.
 
 ## pluginRequirements (optional)
-This is a list of required plugins for the configuration menu. If the user does not have a required plugin installed, they will be notified which plugins are missing.
+This is a list of required plugins for the configuration menu. If the user does not have a required plugin installed and enabled, they will be notified which plugins are missing.
 
 ### Example
 ```
