@@ -4,6 +4,8 @@ The Mod Configuration Menu is a settings page for mods.
 
 It provides a central location for mod configuration, accessible via the Pause menu.
 
+MCM menus live in their own directory in `MCM\Config\ModName`, while user settings are located in `MCM\Settings\ModName.ini`.
+
 # Folder Structure
 ```
 Data/
