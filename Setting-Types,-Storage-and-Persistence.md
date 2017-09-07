@@ -92,6 +92,7 @@ There are two ways to do this:
 
 ## Control Action
 Use the `{value}` keyword to substitute the value of a control in a Papyrus function call.
+Note that the data type of the parameter will match the value type of the control. (See top of page for the table)
 ```
 {
   ...
@@ -105,7 +106,8 @@ Use the `{value}` keyword to substitute the value of a control in a Papyrus func
 ```
 
 ## Event Registration
-Use the following code to register for a setting changed event:
+Register for the `OnMCMSettingChange` event to be notified when the user changes a setting.  
+To receive events from a specified mod only, use the pipe symbol (|) followed by the mod name. Otherwise, the calling script will receive setting change events from all MCM menus.
 ```
 Event OnInit()
     RegisterForExternalEvent("OnMCMSettingChange|MyModName", "OnMCMSettingChange")
