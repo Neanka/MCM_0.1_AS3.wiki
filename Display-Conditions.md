@@ -29,7 +29,7 @@ The following are equivalent:
 - `"groupCondition": [1]`
 - `"groupCondition": {"OR": [1]}`
 
-### Display if either groupControl 1 _OR_ 2 are true.
+### Display if either groupControl 1 _OR_ 2 is true.
 - `"groupCondition": [1, 2]`
 - `"groupCondition": {"OR": [1, 2]}`
 
