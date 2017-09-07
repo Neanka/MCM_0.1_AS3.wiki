@@ -6,6 +6,8 @@
 
 4. [[Setting Types, Storage and Persistence|Setting Types, Storage and Persistence]]
 
-5. [[Hotkeys|Hotkeys]]
+5. [[Hotkeys]]
 
-6. [[Resources]]
+6. [[Display Conditions]]
+
+7. [[Resources]]
