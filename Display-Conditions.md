@@ -17,3 +17,5 @@ Then assign the `groupControl` property with the same group ID to the control wh
   "groupControl": 1
 }
 ```
+
+The display state of controls with `groupCondition = 1` will now be controlled by the state of the control with `groupControl = 1`.
