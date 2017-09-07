@@ -1,15 +1,15 @@
 # MCM Control Types
 The following control types are available:
-- Spacer
-- Section
-- Text
-- Switcher
-- Button
-- Slider
-- Stepper
-- Dropdown
-- Hotkey
-- Image
+- [Spacer](#spacer)
+- [Section](#section)
+- [Text](#text)
+- [Switcher](#switcher)
+- [Button](#button)
+- [Slider](#slider)
+- [Stepper](#stepper)
+- [Dropdown](#dropdown)
+- [Hotkey](#hotkey)
+- [Image](#image)
 
 # Spacer
 The spacer control type is used to add empty space to a configuration menu.  
