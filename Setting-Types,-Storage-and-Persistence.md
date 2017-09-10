@@ -8,7 +8,7 @@ The following MCM controls accept values:
 | Control Type | Value Type |
 |--------------|------------|
 | Switcher     | Bool       |
-| Slider       | Float      |
+| Slider       | Float, Int |
 | Stepper      | Int        |
 | Dropdown     | Int        |
 
