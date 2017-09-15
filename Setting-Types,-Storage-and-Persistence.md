@@ -19,6 +19,9 @@ Valid options for `sourceType` are:
 - ModSettingInt
 - ModSettingFloat
 - GlobalValue
+- PropertyValueBool _(added in v1.10 - version code 2)_
+- PropertyValueInt _(added in v1.10 - version code 2)_
+- PropertyValueFloat _(added in v1.10 - version code 2)_
 
 # Introducing ModSettings
 ModSettings are a new storage mechanism for mod settings that mods can use to store data.
@@ -84,9 +87,37 @@ GlobalValues are recommended if the setting should be saved with the savegame/ch
 ```
 
 # Papyrus
-Modders can also store settings in their own Papyrus scripts.
+Modders can also store settings in their own Papyrus scripts. The MCM and read and write to Papyrus script properties.
 
-There are two ways to do this:
+To ensure your Papyrus Properties are accessible to the MCM, ensure that they are declared as Auto Properties.
+
+Note that Papyrus properties was added as a source type in MCM v1.10 (version code 2). Ensure that `minMcmVersion` in your `config.json` is set to at least `2` to make use of this feature.
+
+## Example
+Example property declarations in a Papyrus script:
+```
+int Property MyIntProperty = 4 Auto
+float Property MyFloatProperty = 1.5 Auto
+bool Property MyBooleanProperty = True Auto
+```
+A dropdown control retrieving its value from MyIntProperty on the `MCM_Demo.esp|80E` quest:
+```
+{
+  "text": "Dropdown Demo",
+  "type": "dropdown",
+  "help": "Dropdown demo with four options.",
+  "valueOptions": {
+    "options": ["Option 1", "Option 2", "Option 3", "Option 4"],
+    "sourceType": "PropertyValueInt",
+    "sourceForm": "MCM_Demo.esp|80E",
+    "propertyName": "MyIntProperty"
+  }
+}
+```
+
+# Advanced Papyrus Integration
+
+Scripts can be informed when the value of a control changes by doing one of the following:
 - Adding a Papyrus action to a MCM control to pass values to a specified function when they are changed.
 - Registering for a setting-changed event that the MCM dispatches whenever the user changes a setting.
 
