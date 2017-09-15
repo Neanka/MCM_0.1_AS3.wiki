@@ -51,6 +51,9 @@ A dropdown control retrieving its value from MyIntProperty on the `MCM_Demo.esp|
   }
 }
 ```
+The `sourceForm` field accepts the plugin name and the form ID of the form that the Property resides in. In most cases, this form is a Quest.
+
+For example, if your quest has the formID 0000173E, then you would specify "MyMod.esp|173E" as the form parameter. This tells the MCM where the property is located in.
 
 # Introducing ModSettings
 ModSettings are a new storage mechanism for mod settings that mods can use to store data.
