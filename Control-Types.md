@@ -140,12 +140,19 @@ A dropdown allows a single selection from multiple choices. All choices may be v
 # Hotkey
 Hotkeys are a powerful feature of the MCM that allows you to execute a mod action when a key is pressed.
 All hotkeys must be defined in `keybinds.json`. See [[Hotkeys|Hotkeys]].
+
+`id`: The hotkey identifier. This must match the keybind definition in `keybinds.json`.  
+_`allowModifierKeys`_: (Optional) Determines whether modifier keys (Ctrl, Shift, Alt) are allowed when assigning a keybind. Defaults to true if not specified.
+
 ```
 {
   "id": "demo_hotkey",
   "text": "Demo Hotkey",
   "type": "hotkey",
   "help": "This hotkey does something cool."
+  "valueOptions": {
+    "allowModifierKeys": true      // Optional. Defaults to true.
+  }
 }
 ```
 
