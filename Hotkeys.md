@@ -69,3 +69,6 @@ Runs the specified console command. This will also log the command to the comman
   ]
 }
 ```
+The `form` field accepts the plugin name and the form ID of the form that you want to call a function on. In most cases, this form is a Quest.
+
+For example, if your quest has the formID 0000173E, then you would specify "MyMod.esp|173E" as the form parameter. This tells the MCM where the function is located in.
