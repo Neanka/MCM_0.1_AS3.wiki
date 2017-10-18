@@ -126,7 +126,9 @@ Scripts can be informed when the value of a control changes by doing one of the 
 
 ## Control Action
 Use the `{value}` keyword to substitute the value of a control in a Papyrus function call.
-Note that the data type of the parameter will match the value type of the control. (See top of page for the table)
+Note that the data type of the parameter will match the value type of the control. (See top of page for the table)  
+
+When passing a constant value to a function, the desired data type can be specified by prefixing `{i}/{b}/{f}/{s}` to the value. This casts the value to an int, bool, float or string, respectively. e.g. `"{i}42"`
 ```
 {
   ...
