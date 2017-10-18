@@ -10,6 +10,8 @@ The following control types are available:
 - [Dropdown](#dropdown)
 - [Hotkey](#hotkey)
 - [Image](#image)
+- Positioner
+- Textinput
 
 # Spacer
 The spacer control type is used to add empty space to a configuration menu.  
