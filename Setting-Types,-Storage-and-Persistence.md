@@ -186,6 +186,6 @@ EndFunction
 
 ; Can be added to the config.json as an action/CallFunction to update internal properties and variables after MCM changes any of them
 Function MCMApply()
-	Update()
+    Update()
 EndFunction
 ```
