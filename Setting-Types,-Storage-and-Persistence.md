@@ -145,16 +145,45 @@ e.g. `"{i}42"`
 ## Event Registration
 Register for the `OnMCMSettingChange` event to be notified when the user changes a setting.  
 To receive events from a specified mod only, use the pipe symbol (|) followed by the mod name. Otherwise, the calling script will receive setting change events from all MCM menus.
+
 ```
-Event OnInit()
-    RegisterForExternalEvent("OnMCMSettingChange|MyModName", "OnMCMSettingChange")
+Event OnQuestInit()
+    playerref = Game.GetPlayer()
+    RegisterForRemoteEvent(playerref, "OnPlayerLoadGame")
+    RegisterCustomEvents()
+    Update()
 EndEvent
 
+Event Actor.OnPlayerLoadGame(Actor akSender)
+    RegisterCustomEvents()
+    Update()
+EndEvent
+
+Function RegisterCustomEvents()
+    RegisterForExternalEvent("OnMCMOpen", "OnMCMOpen");
+    RegisterForExternalEvent("OnMCMSettingChange|MCM_Demo", "OnMCMSettingChange")
+EndFunction
+
+Function Update()
+    ;update whatever variables and properties that are needed by MCM when the user loads a saved game
+EndFunction
+
+Function OnMCMOpen()
+    Update()
+    MCM.RefreshMenu()
+    Debug.Notification("MCM Menu was opened")
+EndFunction
+
 Function OnMCMSettingChange(string modName, string id)
-    If (modName == "MyModName")
-        If (id == "MyControlID")
-            Debug.Notification("MyControlID's value was changed!")
+    If (modName == "MCM_Demo") ; if you registered with OnMCMSettingChange|MCM_Demo this should always be true
+        If (id == "control_id")
+            Debug.Notification("control_id value was changed!")
         EndIf
     EndIf
+EndFunction
+
+; Can be added to the config.json as an action/CallFunction to update internal properties and variables after MCM changes any of them
+Function MCMApply()
+	Update()
 EndFunction
 ```
