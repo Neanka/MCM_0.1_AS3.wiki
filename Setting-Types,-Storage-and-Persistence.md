@@ -143,8 +143,8 @@ e.g. `"{i}42"`
 ```
 
 ## Event Registration
-Register for the `OnMCMSettingChange` event to be notified when the user changes a setting.  
-To receive events from a specified mod only, use the pipe symbol (|) followed by the mod name. Otherwise, the calling script will receive setting change events from all MCM menus.
+Register for the `OnMCMOpen` event to be notified when the user opens the MCM menu. NOTE: the menu will be rendered by the time your Papyrus script is run, so if you want to make changes that will affect the menu, call MCM.RefreshMenu() in your OnMCMOpen function.
+Register for the `OnMCMSettingChange` event to be notified when the user changes a setting. To receive events from a specified mod only, use the pipe symbol (|) followed by the mod name. Otherwise, the calling script will receive setting change events from all MCM menus.
 
 ```
 Event OnQuestInit()
