@@ -4,7 +4,7 @@ The following control types are available:
 - [Section](#section)
 - [Text](#text)
 - [Switcher](#switcher)
-- [HiddenSwitcher](#hiddenSwitcher)
+- [HiddenSwitcher](#hiddenswitcher)
 - [Button](#button)
 - [Slider](#slider)
 - [Stepper](#stepper)
