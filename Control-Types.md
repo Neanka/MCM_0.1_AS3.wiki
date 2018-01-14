@@ -4,6 +4,7 @@ The following control types are available:
 - [Section](#section)
 - [Text](#text)
 - [Switcher](#switcher)
+- [HiddenSwitcher](#hiddenSwitcher)
 - [Button](#button)
 - [Slider](#slider)
 - [Stepper](#stepper)
@@ -59,6 +60,22 @@ A switcher is a two-state ON/OFF control.
   "text": "Mod Enabled",
   "type": "switcher",
   "help": "Controls whether the mod is enabled."
+}
+```
+
+# HiddenSwitcher
+A hiddenSwitcher is a two-state ON/OFF control, but invisible from the menu. You can use it to have the value of a global variable or script property be a groupControl. You may need to call MCM.RefreshMenu() in an OnMCMOpen() event in order to ensure the menu is updated based on the values of your script properties.
+```
+{
+  "type": "hiddenSwitcher",
+  "text": "Has Scrapper Level 2 Perk",
+  "groupControl": 2,
+  "valueOptions": 
+  {
+    "sourceType": "PropertyValueInt",
+    "sourceForm": "TaggingAssistant-AllDLC.esp|850",
+    "propertyName": "pTaggingAssistantHasScrapper2Perk"
+  }
 }
 ```
 
