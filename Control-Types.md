@@ -68,13 +68,13 @@ A hiddenSwitcher is a two-state ON/OFF control, but invisible from the menu. You
 ```
 {
   "type": "hiddenSwitcher",
-  "text": "Has Scrapper Level 2 Perk",
+  "text": "Invisible switcher control, this will not be displayed",
   "groupControl": 2,
   "valueOptions": 
   {
     "sourceType": "PropertyValueInt",
-    "sourceForm": "TaggingAssistant-AllDLC.esp|850",
-    "propertyName": "pTaggingAssistantHasScrapper2Perk"
+    "sourceForm": "MCM_Demo.esp|800",
+    "propertyName": "pShouldDisplayGroup2"
   }
 }
 ```
