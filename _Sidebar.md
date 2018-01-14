@@ -6,8 +6,10 @@
 
 4. [[Setting Types, Storage and Persistence|Setting Types, Storage and Persistence]]
 
-5. [[Hotkeys]]
+5. [[Advanced Papyrus Integration|Advanced Papyrus Integration]]
 
-6. [[Display Conditions]]
+6. [[Hotkeys]]
 
-7. [[Resources]]
+7. [[Display Conditions]]
+
+8. [[Resources]]
