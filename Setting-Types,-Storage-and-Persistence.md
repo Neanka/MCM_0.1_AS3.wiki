@@ -165,7 +165,9 @@ Function RegisterCustomEvents()
 EndFunction
 
 Function Update()
-    ;update whatever variables and properties that are needed by MCM when the user loads a saved game
+    ;update whatever variables and properties that are needed by MCM:
+    ;(1) when the user loads a saved game, or
+    ;(2) when MCM changes your global variables or script properties via controls
 EndFunction
 
 Function OnMCMOpen()
