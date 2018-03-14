@@ -168,7 +168,7 @@ _`allowModifierKeys`_: (Optional) Determines whether modifier keys (Ctrl, Shift,
   "id": "demo_hotkey",
   "text": "Demo Hotkey",
   "type": "hotkey",
-  "help": "This hotkey does something cool."
+  "help": "This hotkey does something cool.",
   "valueOptions": {
     "allowModifierKeys": true      // Optional. Defaults to true.
   }
