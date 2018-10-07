@@ -95,6 +95,7 @@ Action types:
   "action": {
     "type": "CallFunction",
     "form": "MCM_Demo.esp|800",
+    "scriptName": "MyScript",     // Optional. Only required if the specified form has multiple scripts attached.
     "function": "SetIntensity",
     "params": [50.0]
   }
