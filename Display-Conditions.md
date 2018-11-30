@@ -35,3 +35,6 @@ The following are equivalent:
 
 ### Display if both groupControl 1 _AND_ 2 are true.
 - `"groupCondition": {"AND": [1, 2]}`
+
+### Display if both groupControl 1 _AND_ 2 are true and all others groupControls at this page false.
+- `"groupCondition": {"ONLY": [1, 2]}`
