@@ -13,3 +13,5 @@
 7. [[Display Conditions]]
 
 8. [[Resources]]
+
+9. [[Translations / i18n]]
